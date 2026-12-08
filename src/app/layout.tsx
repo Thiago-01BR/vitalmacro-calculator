@@ -16,7 +16,8 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://vitalmacro.vercel.app';
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  'https://vitalmacro-calculator.vercel.app';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

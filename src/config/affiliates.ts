@@ -4,15 +4,11 @@ import type { Goal } from '@/types/calculator';
  * ============================================================================
  * AFFILIATE RECOMMENDATIONS CONFIGURATION
  * ============================================================================
- * Swap in your ClickBank hoplinks, Amazon Associates links, or direct partner
- * tracking URLs below. Every card renders dynamically based on the user's
- * selected goal ("lose_fat" | "maintain" | "build_muscle").
+ * Active ClickBank Hoplinks configured across all three fitness goals
+ * ("lose_fat" | "maintain" | "build_muscle").
  *
- * Tips for highest conversion:
- * - Amazon Associates: link directly to a high-rated digital food scale,
- *   whey isolate protein, or meal prep containers using your `?tag=yourtag-20`.
- * - ClickBank / Direct Partners: replace `url` with your hoplink or tracking
- *   redirect URL (e.g., `https://hop.clickbank.net/?affiliate=...`).
+ * You can replace or rotate any `url` below anytime with new ClickBank
+ * hoplinks or Amazon Associates links (?tag=yourtag-20).
  */
 
 export interface AffiliateRecommendation {
@@ -31,19 +27,19 @@ export const GOAL_RECOMMENDATION_META: Record<
   { headingNote: string; subtitle: string }
 > = {
   lose_fat: {
-    headingNote: 'Fat Loss Toolkit',
+    headingNote: 'Fat Loss & Metabolic Support',
     subtitle:
-      'Turn your calorie deficit into predictable weekly fat loss with accurate tracking and high-satiety nutrition.',
+      'Pair your daily calorie deficit with targeted digestive comfort and cardiometabolic wellness support.',
   },
   maintain: {
-    headingNote: 'Consistency & Balance',
+    headingNote: 'Daily Vitality & Longevity',
     subtitle:
-      'Lock in your maintenance TDEE effortlessly with tools that make everyday macro habits automatic.',
+      'Support healthy circulation, cardiovascular energy, and smooth joint mobility while maintaining your target weight.',
   },
   build_muscle: {
-    headingNote: 'Lean Muscle Stack',
+    headingNote: 'Performance & Recovery Stack',
     subtitle:
-      'Hit your daily protein and +300 kcal surplus cleanly so extra calories fuel strength and recovery.',
+      'Maximize training blood flow, lifting stamina, and post-workout muscle and joint recovery alongside your surplus.',
   },
 };
 
@@ -53,104 +49,98 @@ export const AFFILIATE_RECOMMENDATIONS: Record<
 > = {
   lose_fat: [
     {
-      id: 'lose-fat-meal-plan',
+      id: 'lose-fat-bellyflush',
       badge: 'Top Pick for Fat Loss',
-      category: 'Structured Nutrition',
-      title: 'Custom High-Protein Fat Loss Meal Plan',
+      category: 'Digestive & Gut Reset',
+      title: 'BellyFlush™ Gut Cleanse & Digestive Support',
       description:
-        'Eliminate macro guesswork with done-for-you weekly grocery lists and calorie-counted recipes built around a sustainable deficit.',
+        'Shifting into a higher-protein calorie deficit can slow digestion. Support gentle regularity, lighter bloating, and daily gut comfort while you lose weight.',
       highlights: [
-        'Pre-portioned recipes matched to your daily calories',
-        'High-volume, filling meals to prevent evening cravings',
-        'Instant digital access with printable prep checklists',
+        'Botanical blend formulated for healthy digestive flow & regularity',
+        'Helps ease occasional bloating and sluggish digestion during diet changes',
+        'Simple daily routine designed to complement a structured calorie deficit',
       ],
-      ctaText: 'View Custom Meal Plans',
-      // TODO: Replace with your ClickBank hoplink or partner meal plan URL
-      url: 'https://example.com/affiliate/fat-loss-meal-plan',
+      ctaText: 'Explore BellyFlush™ Official Offer',
+      url: 'https://f38f1riafdwhog85qaqjveaq1w.hop.clickbank.net',
     },
     {
-      id: 'lose-fat-food-scale',
-      badge: 'Essential Gear',
-      category: 'Kitchen Precision',
-      title: 'Digital Kitchen Food Scale & Macro Prep Kit',
+      id: 'lose-fat-cholesterol-wellness',
+      badge: 'Metabolic Health',
+      category: 'Lipid & Heart Balance',
+      title: 'Healthy Cholesterol & Cardiometabolic Protocol',
       description:
-        'Studies show eyeballing portions can hide 300–500 untracked calories a day. Measure proteins, oils, and carbs in seconds.',
+        'Many adults start a calorie deficit to improve both their waistline and lab markers. Discover practical daily strategies to support healthy lipid and cholesterol balance.',
       highlights: [
-        '0.1g / 1g precision sensor with instant oz/g toggle',
-        'Tare function for zero-mess bowl and plate weighing',
-        'Pairs seamlessly with any macro tracking app',
+        'Step-by-step nutritional approach for healthy cholesterol levels',
+        'Aligns naturally with whole-food macro tracking and fat loss',
+        'Clear, actionable guidance for long-term cardiovascular wellness',
       ],
-      ctaText: 'Check Top-Rated Food Scales',
-      // TODO: Replace with your Amazon Associates affiliate link (?tag=your-tag-20)
-      url: 'https://example.com/affiliate/amazon-digital-food-scale',
+      ctaText: 'View Cholesterol Wellness Guide',
+      url: 'https://6c793rm7i93cm2y7nfrcr5xmuu.hop.clickbank.net',
     },
   ],
   maintain: [
     {
-      id: 'maintain-macro-cookbook',
-      badge: 'Reader Favorite',
-      category: 'Everyday Recipes',
-      title: '20-Minute Macro-Friendly Cookbook',
+      id: 'maintain-venoplus8',
+      badge: 'Trending Wellness',
+      category: 'Heart & Nitric Oxide',
+      title: 'VenoPlus 8™ Heart Health & Nitric Oxide Support',
       description:
-        'Stay effortlessly within your maintenance calories with quick, family-friendly breakfasts, lunches, and dinners.',
+        'Support healthy blood flow, vascular elasticity, and steady all-day energy as part of your balanced maintenance nutrition routine.',
       highlights: [
-        'Exact calories and P/C/F macros listed per serving',
-        'Budget-friendly ingredients from any local grocery store',
-        'Smart swaps for takeout favorites without feeling restricted',
+        'Supports natural nitric oxide production and healthy circulation',
+        'Nutrient-dense powder scoop formulated for daily cardiovascular care',
+        'Helps sustain everyday stamina, focus, and active vitality',
       ],
-      ctaText: 'Explore Macro Recipes',
-      // TODO: Replace with your Amazon or ClickBank affiliate link
-      url: 'https://example.com/affiliate/macro-cookbook',
+      ctaText: 'Check VenoPlus 8™ Availability',
+      url: 'https://1d706pkgo92lta7fhkt9ym0x3c.hop.clickbank.net',
     },
     {
-      id: 'maintain-meal-containers',
-      badge: 'Time Saver',
-      category: 'Weekly Prep',
-      title: 'Portion-Control Glass Meal Prep Containers',
+      id: 'maintain-joint-genesis',
+      badge: 'Active Mobility',
+      category: 'Joint Cushioning',
+      title: 'Joint Genesis™ Daily Joint Comfort & Mobility',
       description:
-        'Prep 3–4 days of balanced meals in under an hour so busy workdays never derail your maintenance targets.',
+        'Stay consistent with daily steps, workouts, and an active lifestyle by supporting synovial fluid hydration and smooth, comfortable joint movement.',
       highlights: [
-        'Leak-proof BPA-free lids, microwave and dishwasher safe',
-        'Pre-sized compartments help keep portions consistent',
-        'Durable borosilicate glass with zero odor retention',
+        'Targets joint lubrication, flexibility, and everyday movement comfort',
+        'Ideal for active adults keeping up daily walking and resistance workouts',
+        'Once-daily capsule backed by modern joint-health nutrition research',
       ],
-      ctaText: 'See Prep Container Sets',
-      // TODO: Replace with your Amazon Associates affiliate link (?tag=your-tag-20)
-      url: 'https://example.com/affiliate/meal-prep-containers',
+      ctaText: 'Learn More About Joint Genesis™',
+      url: 'https://c614blsbdf2lu983x21el1wyc9.hop.clickbank.net',
     },
   ],
   build_muscle: [
     {
-      id: 'build-muscle-protein',
-      badge: 'Best Value Per Gram',
-      category: 'Clean Supplementation',
-      title: 'Grass-Fed Whey Isolate Protein Powder',
+      id: 'build-muscle-venoplus8',
+      badge: 'Blood Flow & Stamina',
+      category: 'Nitric Oxide Performance',
+      title: 'VenoPlus 8™ Nitric Oxide & Circulation Booster',
       description:
-        'Hit your daily muscle-building protein target cleanly without excess fats or sugars—fast-digesting for post-workout recovery.',
+        'Healthy nitric oxide levels support oxygen and nutrient delivery to working muscles—helping you power through demanding resistance sessions.',
       highlights: [
-        '25g+ complete protein and ~110 kcal per scoop',
-        'Third-party tested for purity with low lactose',
-        'Mixes smoothly in shakes, oats, or yogurt bowls',
+        'Promotes nitric oxide signaling for blood flow and workout endurance',
+        'Supports nutrient delivery alongside your +300 kcal muscle-building plan',
+        'Clean daily scoop that stacks easily with your pre- or post-workout meal',
       ],
-      ctaText: 'Compare Clean Whey Isolates',
-      // TODO: Replace with your Amazon Associates or supplement partner link
-      url: 'https://example.com/affiliate/whey-isolate-protein',
+      ctaText: 'See VenoPlus 8™ Nitric Oxide Formula',
+      url: 'https://1d706pkgo92lta7fhkt9ym0x3c.hop.clickbank.net',
     },
     {
-      id: 'build-muscle-creatine-program',
-      badge: 'Strength & Hypertrophy',
-      category: 'Performance Stack',
-      title: 'Micronized Creatine + Hypertrophy Guide',
+      id: 'build-muscle-balmorex',
+      badge: 'Post-Workout Recovery',
+      category: 'Muscle & Joint Relief',
+      title: 'Balmorex Pro™ Muscle, Back & Joint Recovery Cream',
       description:
-        'Maximize your +300 kcal lean surplus by pairing progressive overload training with the most researched strength supplement.',
+        'Heavy squats, presses, and progressive overload put real demand on muscles and joints. Soothe post-training soreness fast so you never miss your next session.',
       highlights: [
-        'Supports higher training volume and lean mass gains',
-        'Pure unflavored creatine monohydrate (5g daily)',
-        'Pairs with structured 4-day & 5-day lifting splits',
+        'Fast-absorbing, non-greasy topical recovery cream for back, knees, and shoulders',
+        '27-in-1 botanical & soothing complex for targeted post-lifting comfort',
+        'Pairs with Joint Genesis™ or progressive strength routines for consistent training',
       ],
-      ctaText: 'View Strength & Creatine Picks',
-      // TODO: Replace with your Amazon Associates or ClickBank affiliate link
-      url: 'https://example.com/affiliate/creatine-hypertrophy-stack',
+      ctaText: 'Explore Balmorex Pro™ Recovery Cream',
+      url: 'https://e3e15okel1umkbw-lfq8s28x9v.hop.clickbank.net',
     },
   ],
 };

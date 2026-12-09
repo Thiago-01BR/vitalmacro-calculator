@@ -188,4 +188,158 @@ export const SCIENCE_MYTHS: ScienceMythItem[] = [
       },
     ],
   },
+  {
+    id: 'creatine-hair-loss-kidneys',
+    category: 'Strength & Training',
+    verdict: 'Myth',
+    myth: 'Creatine monohydrate causes hair loss and damages healthy kidneys.',
+    evidenceHeadline:
+      'Direct clinical trials show zero hair follicle loss, no DHT spike, and strong renal safety.',
+    summary:
+      'The baldness rumor came from a single 2009 rugby study that never actually measured hair. In 2025, a 12-week randomized placebo-controlled trial directly assessed follicular density, hair thickness, and DHT levels on 5g/day of creatine and found zero differences versus placebo—aligning with decades of safety data in healthy kidneys.',
+    practicalTakeaway:
+      'Take 3–5g of plain creatine monohydrate daily to preserve strength and lean muscle—even during a fat-loss deficit.',
+    citations: [
+      {
+        authors: 'Lak M, Forbes SC, Ashtary-Larky D, et al.',
+        year: 2025,
+        title:
+          'Does creatine cause hair loss? A 12-week randomized controlled trial',
+        journal: 'Journal of the International Society of Sports Nutrition',
+      },
+      {
+        authors: 'Antonio J, Candow DG, Forbes SC, et al.',
+        year: 2021,
+        title:
+          'Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show?',
+        journal: 'Journal of the International Society of Sports Nutrition',
+      },
+    ],
+  },
+  {
+    id: 'sleep-deprivation-fat-vs-muscle-loss',
+    category: 'Metabolism',
+    verdict: 'Nuanced',
+    myth: 'Sleep duration does not matter for fat loss as long as you hit your calorie deficit.',
+    evidenceHeadline:
+      'Short sleep shifts weight loss away from body fat and toward lean muscle loss.',
+    summary:
+      'In a controlled crossover trial, dieting adults who slept 5.5 hours instead of 8.5 hours on the exact same calorie deficit lost 55% less body fat and 60% more fat-free muscle mass. A separate clinical trial found that extending sleep by ~1.2 hours helped short-sleeping adults spontaneously eat ~270 fewer calories per day.',
+    practicalTakeaway:
+      'Aim for 7–8.5 hours of sleep per night so your calorie deficit burns stored body fat rather than hard-earned muscle.',
+    citations: [
+      {
+        authors: 'Nedeltcheva AV, Kilkus JM, Imperial J, Schoeller DA, Penev PD',
+        year: 2010,
+        title:
+          'Insufficient sleep undermines dietary efforts to reduce adiposity',
+        journal: 'Annals of Internal Medicine',
+      },
+      {
+        authors: 'Tasali E, Wroblewski K, Kahn E, Kilkus J, Schoeller DA',
+        year: 2022,
+        title:
+          'Effect of Sleep Extension on Objectively Assessed Energy Intake Among Adults With Overweight in Real-life Settings: A Randomized Clinical Trial',
+        journal: 'JAMA Internal Medicine',
+      },
+    ],
+  },
+  {
+    id: 'diet-soda-artificial-sweeteners',
+    category: 'Fat Loss',
+    verdict: 'Myth',
+    myth: 'Diet soda and zero-calorie sweeteners spike insulin and block weight loss.',
+    evidenceHeadline:
+      'Replacing sugary drinks with zero-calorie beverages reduces weight comparably to water.',
+    summary:
+      'Across a 1-year randomized clinical trial and a comprehensive JAMA Network Open meta-analysis, substituting sugar-sweetened beverages with low- or no-calorie sweetened drinks consistently reduced body weight, BMI, and body fat—matching (and in adherence-heavy phases slightly outperforming) plain water.',
+    practicalTakeaway:
+      'Prioritize water first, but feel free to use zero-calorie beverages if they curb sweet cravings and keep your deficit effortless.',
+    citations: [
+      {
+        authors: 'McGlynn ND, Khan TA, Wang L, et al.',
+        year: 2022,
+        title:
+          'Association of Low- and No-Calorie Sweetened Beverages as a Replacement for Sugar-Sweetened Beverages With Body Weight and Cardiometabolic Risk: A Systematic Review and Meta-analysis',
+        journal: 'JAMA Network Open',
+      },
+      {
+        authors: 'Peters JC, Beck J, Cardel M, et al.',
+        year: 2016,
+        title:
+          'The effects of water and non-nutritive sweetened beverages on weight loss and weight maintenance: A 1-year randomized clinical trial',
+        journal: 'Obesity',
+      },
+    ],
+  },
+  {
+    id: 'concurrent-cardio-kills-gains',
+    category: 'Strength & Training',
+    verdict: 'Nuanced',
+    myth: 'Doing cardio alongside lifting destroys muscle hypertrophy ("cardio kills gains").',
+    evidenceHeadline:
+      'Concurrent cardio does not blunt muscle growth or max strength when programmed smartly.',
+    summary:
+      'Updated meta-analyses pooling dozens of concurrent training studies confirm that adding aerobic cardio to resistance training does not reduce whole-muscle or muscle-fiber hypertrophy. Only explosive power can dip slightly when exhausting cardio is performed immediately before lifting in the same workout.',
+    practicalTakeaway:
+      'Lift weights first and do cardio afterward (or separate sessions by a few hours) to build muscle and cardiovascular fitness together.',
+    citations: [
+      {
+        authors: 'Schumann M, Feuerbacher JF, Sünkeler M, et al.',
+        year: 2022,
+        title:
+          'Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis',
+        journal: 'Sports Medicine',
+      },
+      {
+        authors: 'Lundberg TR, Feuerbacher JF, Sünkeler M, Schumann M',
+        year: 2022,
+        title:
+          'The Effects of Concurrent Aerobic and Strength Training on Muscle Fiber Hypertrophy: A Systematic Review and Meta-Analysis',
+        journal: 'Sports Medicine',
+      },
+    ],
+  },
+  {
+    id: 'ten-thousand-steps-threshold',
+    category: 'Fat Loss',
+    verdict: 'Myth',
+    myth: 'Walking does not improve health or fat loss unless you hit 10,000 steps daily.',
+    evidenceHeadline:
+      'Major health benefits start around 4,000–6,000 steps and plateau near 7,000–9,000.',
+    summary:
+      'The famous 10,000-step benchmark originated from a 1965 Japanese pedometer marketing campaign, not clinical science. A Lancet Public Health meta-analysis of nearly 48,000 adults across 15 cohorts found steep mortality and cardiometabolic risk reductions starting at 4,000–6,000 steps/day, leveling off around 6,000–8,000 (ages 60+) and 8,000–10,000 (under 60).',
+    practicalTakeaway:
+      'Add 2,000–3,000 extra daily steps above your current baseline—consistency around 7,500+ steps beats perfection.',
+    citations: [
+      {
+        authors: 'Paluch AE, Bajpai S, Bassett DR, et al.',
+        year: 2022,
+        title:
+          'Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts',
+        journal: 'The Lancet Public Health',
+      },
+    ],
+  },
+  {
+    id: 'ultra-processed-foods-same-macros',
+    category: 'Protein & Macros',
+    verdict: 'Nuanced',
+    myth: '1,000 calories of ultra-processed snacks keeps you just as full as 1,000 calories of whole foods.',
+    evidenceHeadline:
+      'Ultra-processed diets trigger ~500 extra calories/day of spontaneous eating via lower satiety.',
+    summary:
+      'In a landmark NIH inpatient metabolic ward study, volunteers offered ultra-processed versus unprocessed meals matched for presented calories, macronutrients, sugar, sodium, and fiber spontaneously ate roughly 500 more calories per day on the ultra-processed menu due to faster eating rates and weaker gut fullness hormones.',
+    practicalTakeaway:
+      'Build 80% of your macro targets around minimally processed proteins, fruits, potatoes, oats, and vegetables so hunger stays effortless.',
+    citations: [
+      {
+        authors: 'Hall KD, Ayuketah A, Brychta R, et al.',
+        year: 2019,
+        title:
+          'Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake',
+        journal: 'Cell Metabolism',
+      },
+    ],
+  },
 ];

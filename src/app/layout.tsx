@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
 import { FAQ_ITEMS } from '@/config/faq';
 import './globals.css';
 
@@ -65,6 +66,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: '9y9P6CWfcwcm6Yv5m1bxT_T_CQQHeyWRfCbz8l2xHJY',
+    other: {
+      'p:domain_verify': 'd5682940ed309964f0b61b5dd9fbe1c3',
+    },
   },
 };
 
@@ -119,6 +123,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
         {children}
+        <Analytics />
       </body>
     </html>
   );
